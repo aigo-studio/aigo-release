@@ -2,7 +2,7 @@
 
 > 아이고 어려워? 이제 버튼만 누르세요. — 엄마아빠를 위한 AI 비서 첫걸음
 
-**[👉 최신 버전 받기](https://github.com/masungKim/aigo-release/releases/latest)**
+**[👉 최신 버전 받기](https://github.com/aigo-studio/aigo-release/releases/latest)**
 
 | 내 컴퓨터 | 받을 파일 |
 |---|---|
