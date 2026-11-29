@@ -1,1 +1,26 @@
-{ "version": "0.1.0", "date": "2026-11-26", "notes": ["첫 버전"] }
+{
+  "version": "0.2.0",
+  "date": "2026-11-29",
+  "notes": [
+    "화면을 더 차분하고 읽기 쉽게 바꿨어요",
+    "탭을 첫걸음 · 생활 레시피 · 더 배우기로 정리하고, 위쪽 버튼은 [설정] 하나로 모았어요",
+    "다음부터는 앱에서 버튼 하나로 업데이트돼요"
+  ],
+  "files": {
+    "mac-apple": {
+      "url": "https://github.com/aigo-studio/aigo-release/releases/download/v0.2.0/Aigo-0.2.0-mac-apple.zip",
+      "sha512": "yM5usza9vL7IP6paOk//5NAx7ui4YX7r+plKUhU0EobJHMCpLhjhCG0uW9m/PYEF49IqF6VpuK1Vr6PFkFpcmw==",
+      "size": 101180763
+    },
+    "mac-intel": {
+      "url": "https://github.com/aigo-studio/aigo-release/releases/download/v0.2.0/Aigo-0.2.0-mac-intel.zip",
+      "sha512": "9X7l5BvEVYZEoCA4y6/JEbkJepHgqaV7ETGWars/lhgw203gbZQTSjalWaS8rKU239c43uEYkSodwvY2CHzUxg==",
+      "size": 107975376
+    },
+    "windows": {
+      "url": "https://github.com/aigo-studio/aigo-release/releases/download/v0.2.0/Aigo-Setup-0.2.0-windows.exe",
+      "sha512": "9Pch0sohDwXuXeZixqyFzOI2jIgl9PO+BIDMUWLFMRbdLaoMxpOlQboAhubQYG6sdXUw94f2Ow676nJcRk2VMA==",
+      "size": 85225732
+    }
+  }
+}
